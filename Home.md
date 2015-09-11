@@ -1,5 +1,6 @@
 Welcome to the NodeJS wiki!
-
+<pre>
+<code>
 var http=require("http");
 http.createServer(function (request, response) {
 
@@ -14,3 +15,5 @@ http.createServer(function (request, response) {
 
 // Console will print the message
 console.log('Server running at http://127.0.0.1:7860/');
+</code>
+</pre>
